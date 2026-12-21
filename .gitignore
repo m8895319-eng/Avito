@@ -1,0 +1,27 @@
+# Local application data and secrets
+backend/data/
+data/
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+vapid_private.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / build
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/ios/
+*.tsbuildinfo
+*.apk
+*.aab
