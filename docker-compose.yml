@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      AVITO_DB_PATH: /app/data/avito.db
+      AVITO_API_TOKEN: ${AVITO_API_TOKEN:-}
+      AVITO_CORS_ORIGINS: ${AVITO_CORS_ORIGINS:-https://jdf.io}
+      AVITO_ALLOWED_IMPORT_HOSTS: ${AVITO_ALLOWED_IMPORT_HOSTS:-}
+      AVITO_VAPID_PRIVATE_KEY: ${AVITO_VAPID_PRIVATE_KEY:-}
+      AVITO_VAPID_CLAIMS_EMAIL: ${AVITO_VAPID_CLAIMS_EMAIL:-mailto:owner@example.invalid}
+    restart: unless-stopped
