@@ -3,10 +3,11 @@
 ## Что уже подготовлено
 
 - `.github/workflows/ci.yml` запускает Python-тесты и production-сборку frontend на push/PR.
-- `.github/workflows/pages.yml` собирает только `frontend/dist` и публикует статику в GitHub Pages после push в `main` или ручного запуска workflow. Если в корне есть `CNAME`, он копируется в артефакт и frontend собирается для корня домена; иначе используется стандартный URL Pages и base path `/Avito/`.
-- GitHub Pages не запускает FastAPI, SQLite и фоновые задачи. Без отдельного backend интерфейс покажет форму подключения, но данные и анализ не заработают.
+- Корневой `index.html` — самостоятельный адаптивный сайт с интерактивной демо-подборкой. Он работает и при legacy-источнике Pages `main`/`/`; демо-карточки вымышлены, добавленные примеры хранятся только в браузере.
+- `.github/workflows/pages.yml` собирает React/PWA-приложение в `/app/`, добавляет сайт-демо в корень артефакта и публикует оба пути в GitHub Pages после push в `main` или ручного запуска workflow. Путь приложения — `/app/` на домене из `CNAME` и `/Avito/app/` на стандартном URL репозитория.
+- GitHub Pages не запускает FastAPI, SQLite и фоновые задачи. Для анализа своих данных нужен отдельный HTTPS backend; без него доступно только локальное демо.
 
-В настройках репозитория GitHub **Settings → Pages → Build and deployment → Source** должен быть выбран **GitHub Actions**. Текущая конфигурация репозитория использует legacy-источник `main`/`/`; переключайте его после того, как изменения будут влиты в `main` и workflow готов к запуску.
+Для публикации React/PWA-приложения в настройках репозитория GitHub **Settings → Pages → Build and deployment → Source** выберите **GitHub Actions**. Пока установлен legacy-источник `main`/`/`, корневой сайт из `index.html` всё равно отображается, но артефакт workflow и путь `/app/` не используются.
 
 ## Backend на личном VPS
 

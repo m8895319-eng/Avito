@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f3f5ef" />
+    <meta name="description" content="Deal Finder помогает сравнить импортированные объявления с аналогами, оценить экономию и заметить риски. Попробуйте интерактивное демо." />
+    <title>Deal Finder — находите действительно выгодное</title>
+    <link rel="stylesheet" href="./site.css" />
+    <script defer src="./site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#demo">К подборке объявлений</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Deal Finder — на главную">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M6.5 16.5 13 23l13-14" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 2.8 19.2 5l3.9-.2 1.7 3.5 3.5 1.7-.2 3.9 2.2 3.1-2.2 3.2.2 3.9-3.5 1.7-1.7 3.5-3.9-.2-3.2 2.2-3.1-2.2-3.9.2-1.7-3.5-3.5-1.7.2-3.9L1.7 17l2.2-3.1-.2-3.9 3.5-1.7 1.7-3.5 3.9.2L16 2.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand-name"><span class="brand-title">deal<span>finder</span></span><small>умный анализ объявлений</small></span>
+        </a>
+
+        <nav class="main-nav" aria-label="Главная навигация">
+          <a href="#demo">Демо-подборка</a>
+          <a href="#how">Как это работает</a>
+          <a href="#trust">О данных</a>
+        </nav>
+
+        <button class="button button-dark header-connect" id="connect-button" type="button">
+          Подключить свои данные
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="menu-button" id="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+        <a href="#demo">Демо-подборка</a>
+        <a href="#how">Как это работает</a>
+        <a href="#trust">О данных</a>
+        <button type="button" id="mobile-connect">Подключить свои данные</button>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero page-width" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> УМНЫЙ АНАЛИЗ ОБЪЯВЛЕНИЙ</div>
+          <h1 id="hero-title">Не просто дешевле.<br /><em>Действительно выгодно.</em></h1>
+          <p class="hero-description">Сравнивайте объявления с похожими товарами, оценивайте экономию и замечайте риски до покупки.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#demo">Открыть демо-подборку <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="text-link text-link-light" href="#how">Как считается выгода <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-footnote"><span class="check-mark">✓</span> Только импортированные данные — без автоматического обхода площадок</div>
+        </div>
+
+        <div class="hero-visual" aria-label="Пример карточки анализа, данные демонстрационные">
+          <div class="visual-glow"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="floating-note floating-note-top"><span class="note-icon note-icon-lime">↘</span><span><strong>−21%</strong><small>к цене аналога</small></span></div>
+          <div class="floating-note floating-note-bottom"><span class="note-icon note-icon-purple">✓</span><span><strong>Низкий риск</strong><small>пример оценки</small></span></div>
+          <div class="hero-product-card">
+            <div class="preview-card-top"><span class="preview-label"><i></i> ПРИМЕР АНАЛИЗА</span><span class="preview-menu">•••</span></div>
+            <div class="preview-product">
+              <div class="preview-product-art" aria-hidden="true">📷</div>
+              <div class="preview-product-info"><span class="preview-category">ФОТОТЕХНИКА · ДЕМО</span><h2>Камера для путешествий</h2><p>Комплект · хорошее состояние</p></div>
+            </div>
+            <div class="preview-price-row"><div><small>Цена в примере</small><strong>48 900 <span>₽</span></strong></div><div class="preview-save"><span>−21%</span><small>к ориентиру</small></div></div>
+            <div class="preview-divider"></div>
+            <div class="preview-bottom"><span class="preview-score"><b>86</b><span>/ 100<br />примерный балл</span></span><span class="preview-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+          </div>
+          <div class="visual-caption"><span class="caption-dot"></span> Все карточки на этой странице — демонстрационные</div>
+        </div>
+
+        <div class="hero-decoration" aria-hidden="true"><span>✳</span><span>＋</span><span>·</span></div>
+      </section>
+
+      <section class="value-strip page-width" aria-label="Особенности сервиса">
+        <div class="value-item"><span class="value-icon value-icon-green">⌕</span><span><strong>Сравнение аналогов</strong><small>сопоставимые модели и параметры</small></span></div>
+        <div class="value-item"><span class="value-icon value-icon-yellow">↗</span><span><strong>Понятная выгода</strong><small>цена, ориентир и разница</small></span></div>
+        <div class="value-item"><span class="value-icon value-icon-blue">◈</span><span><strong>Честная оценка</strong><small>уровень уверенности и риски</small></span></div>
+      </section>
+
+      <section class="demo-section page-width" id="demo" aria-labelledby="demo-title">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> ПОПРОБУЙТЕ САМИ</div>
+            <h2 id="demo-title">Ваша подборка — <em>без лишнего шума.</em></h2>
+            <p>Ищите, фильтруйте, сохраняйте примеры. Ничего не отправляется на сервер.</p>
+          </div>
+          <button class="button button-outline add-button" id="add-open" type="button"><span class="plus-icon">＋</span> Добавить свой пример</button>
+        </div>
+
+        <div class="demo-window">
+          <div class="demo-window-head">
+            <div class="window-title"><span class="window-logo">df</span><span><strong>Моя подборка</strong><small>Локальная демонстрация</small></span></div>
+            <div class="window-head-right"><span class="demo-status"><i></i> DEMO</span><button class="window-menu" id="reset-local" type="button" title="Сбросить локальные примеры">•••</button></div>
+          </div>
+
+          <div class="demo-notice" role="note"><span class="notice-icon">i</span><span><strong>Демо-режим.</strong> Объявления и цены вымышлены — это не предложения с Avito и не текущие рыночные данные. Добавленные вами примеры сохраняются только в этом браузере.</span><button class="notice-dismiss" id="dismiss-notice" type="button" aria-label="Скрыть предупреждение">×</button></div>
+
+          <div class="demo-controls">
+            <label class="search-field" for="search-input"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><input id="search-input" type="search" placeholder="Найти в подборке…" autocomplete="off" /><kbd>⌘ K</kbd></label>
+            <button class="favorite-filter" id="favorite-filter" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> Избранное <b id="favorite-count">0</b></button>
+          </div>
+
+          <div class="demo-filter-row">
+            <div class="category-tabs" id="category-tabs" role="group" aria-label="Фильтр по категории">
+              <button class="category-tab active" type="button" data-category="all" aria-pressed="true">Все <span id="count-all">0</span></button>
+              <button class="category-tab" type="button" data-category="tech" aria-pressed="false">Техника <span id="count-tech">0</span></button>
+              <button class="category-tab" type="button" data-category="home" aria-pressed="false">Дом <span id="count-home">0</span></button>
+              <button class="category-tab" type="button" data-category="fashion" aria-pressed="false">Одежда <span id="count-fashion">0</span></button>
+            </div>
+            <div class="filter-actions">
+              <label class="price-filter"><span>Цена до</span><input id="max-price" type="number" min="0" inputmode="numeric" placeholder="любая" aria-label="Максимальная цена" /><span>₽</span></label>
+              <label class="sort-filter"><span class="sr-only">Сортировка</span><select id="sort-select" aria-label="Сортировка"><option value="savings">Сначала выгода</option><option value="price">Сначала дешевле</option><option value="rating">Сначала рейтинг</option></select></label>
+            </div>
+          </div>
+
+          <div class="results-meta"><p id="results-count">Загрузка примеров…</p><span class="results-meta-note"><span class="mini-shield">✓</span> Можно попробовать без аккаунта</span></div>
+          <div class="results-grid" id="results-grid" aria-live="polite"></div>
+          <div class="empty-state" id="empty-state" hidden><span class="empty-icon">⌕</span><strong>Ничего не нашлось</strong><p>Измените поиск или фильтры — либо добавьте свой пример.</p><button class="button button-outline" id="empty-add" type="button">Добавить пример</button></div>
+          <div class="demo-window-foot"><span><i class="tiny-dot"></i> Демо-данные хранятся на этой странице</span><a href="#trust">Подробнее о данных <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="how-section" id="how" aria-labelledby="how-title">
+        <div class="page-width how-inner">
+          <div class="how-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> ПРОСТО И ПРОЗРАЧНО</div>
+            <h2 id="how-title">Хорошая сделка —<br /><em>это проверяемые цифры.</em></h2>
+            <p>Сервис анализирует каталог, который вы импортировали. Он не сканирует Avito и не обещает найти объявления автоматически.</p>
+            <a class="text-link text-link-dark" href="https://github.com/m8895319-eng/Avito/blob/main/docs/AVITO_API.md" target="_blank" rel="noopener noreferrer">Что доступно в официальном API <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="steps-list">
+            <article class="step-card"><span class="step-number">01</span><div><h3>Добавьте свои объявления</h3><p>Вручную, CSV/JSON или по публичной ссылке — только доступные данные страницы.</p></div><span class="step-icon">＋</span></article>
+            <article class="step-card"><span class="step-number">02</span><div><h3>Сравните похожие товары</h3><p>Сопоставимые модели и характеристики важнее случайно низкой цены.</p></div><span class="step-icon">⌕</span></article>
+            <article class="step-card"><span class="step-number">03</span><div><h3>Оцените экономию и риск</h3><p>Смотрите на разницу с ориентиром, состояние и причины оценки — без гарантий «идеальной сделки».</p></div><span class="step-icon">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-section page-width" id="trust" aria-labelledby="trust-title">
+        <div class="trust-card">
+          <div class="trust-mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M20 4 33 9v9c0 8.1-5.5 14.1-13 18-7.5-3.9-13-9.9-13-18V9l13-5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="m14 20 4 4 8-9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <div class="trust-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> ВАЖНО ЗНАТЬ</div><h2 id="trust-title">Честно о возможностях.</h2><p>Сейчас это интерактивное демо. Для работы с вашими реальными объявлениями нужен отдельный backend — GitHub Pages размещает только статические файлы. Не вводите пароль Avito: сервис его не запрашивает.</p><div class="trust-links"><a href="https://github.com/m8895319-eng/Avito/blob/main/docs/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">Инструкция по запуску backend <span aria-hidden="true">↗</span></a><a href="https://github.com/m8895319-eng/Avito" target="_blank" rel="noopener noreferrer">Исходный код <span aria-hidden="true">↗</span></a></div></div>
+          <button class="button button-dark trust-button" id="trust-connect" type="button">Как подключить <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6.5 16.5 13 23l13-14" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 2.8 19.2 5l3.9-.2 1.7 3.5 3.5 1.7-.2 3.9 2.2 3.1-2.2 3.2.2 3.9-3.5 1.7-1.7 3.5-3.9-.2-3.2 2.2-3.1-2.2-3.9.2-1.7-3.5-3.5-1.7.2-3.9L1.7 17l2.2-3.1-.2-3.9 3.5-1.7 1.7-3.5 3.9.2L16 2.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span class="brand-name"><span class="brand-title">deal<span>finder</span></span><small>умный анализ объявлений</small></span></a>
+      <p>Независимый проект. Не связан с Avito.<br />© <span id="year"></span> Deal Finder</p>
+      <a class="footer-top" href="#top">Наверх <span aria-hidden="true">↑</span></a>
+    </footer>
+
+    <dialog class="site-dialog" id="detail-dialog" aria-labelledby="detail-title">
+      <button class="dialog-close" type="button" data-close aria-label="Закрыть">×</button>
+      <div id="detail-content"></div>
+    </dialog>
+
+    <dialog class="site-dialog form-dialog" id="add-dialog" aria-labelledby="add-title">
+      <button class="dialog-close" type="button" data-close aria-label="Закрыть">×</button>
+      <div class="dialog-eyebrow"><span class="eyebrow-dot"></span> ЛОКАЛЬНЫЙ ПРИМЕР</div>
+      <h2 id="add-title">Добавьте своё объявление</h2>
+      <p class="dialog-intro">Карточка останется только в этом браузере. Для ориентира укажите цену аналога сами — это не автоматическая рыночная оценка.</p>
+      <form id="add-form">
+        <label class="form-label">Название товара<input name="title" type="text" required maxlength="80" placeholder="Например, смартфон 128 ГБ" /></label>
+        <div class="form-two-col"><label class="form-label">Категория<select name="category"><option value="tech">Техника</option><option value="home">Дом</option><option value="fashion">Одежда</option></select></label><label class="form-label">Цена объявления, ₽<input name="price" type="number" required min="1" step="1" placeholder="25000" /></label></div>
+        <label class="form-label">Ваш ориентир цены, ₽<input name="reference" type="number" required min="1" step="1" placeholder="30000" /><small>Например, цена похожего товара, с которой вы хотите сравнить.</small></label>
+        <div class="form-note"><span>i</span><p>Значения сохраняются локально в браузере. Никакие данные не отправляются и не проверяются сервисом.</p></div>
+        <div class="dialog-actions"><button class="button button-outline" type="button" data-close>Отмена</button><button class="button button-dark" type="submit">Добавить в демо <span aria-hidden="true">→</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog class="site-dialog connect-dialog" id="connect-dialog" aria-labelledby="connect-title">
+      <button class="dialog-close" type="button" data-close aria-label="Закрыть">×</button>
+      <div class="dialog-illustration" aria-hidden="true">↗</div>
+      <div class="dialog-eyebrow"><span class="eyebrow-dot"></span> СЛЕДУЮЩИЙ ШАГ</div>
+      <h2 id="connect-title">Подключите свои данные</h2>
+      <p class="dialog-intro">Эта страница — публичная витрина и локальное демо. Чтобы анализировать собственный каталог, запустите backend из исходного кода и подключите его в приложении.</p>
+      <div class="connect-list"><div><span>1</span><p><strong>Разместите backend</strong><small>Отдельный HTTPS-сервер с FastAPI и SQLite.</small></p></div><div><span>2</span><p><strong>Импортируйте каталог</strong><small>Вручную или из CSV/JSON экспорта.</small></p></div><div><span>3</span><p><strong>Анализируйте сделки</strong><small>Смотрите сравнения и риски на ваших данных.</small></p></div></div>
+      <div class="dialog-actions"><a class="button button-outline" href="https://github.com/m8895319-eng/Avito/blob/main/docs/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">Инструкция</a><a class="button button-dark" href="https://github.com/m8895319-eng/Avito" target="_blank" rel="noopener noreferrer">Открыть репозиторий <span aria-hidden="true">↗</span></a></div>
+    </dialog>
+
+    <noscript><div class="noscript-message">Для интерактивной демо-подборки включите JavaScript. Текстовая информация на странице остаётся доступна.</div></noscript>
+  </body>
+</html>
