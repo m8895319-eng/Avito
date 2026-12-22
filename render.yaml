@@ -1,0 +1,22 @@
+# Render Blueprint for a single-owner Docker deployment.
+# Review the service plan and persistent-disk price in Render before deploying.
+services:
+  - type: web
+    name: avito-deal-finder
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    disk:
+      name: avito-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: AVITO_DB_PATH
+        value: /app/data/avito.db
+      - key: AVITO_API_TOKEN
+        generateValue: true
+      - key: AVITO_CORS_ORIGINS
+        value: https://m8895319-eng.github.io,https://jdf.io
