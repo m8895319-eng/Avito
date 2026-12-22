@@ -3,7 +3,7 @@
 ## Что уже подготовлено
 
 - `.github/workflows/ci.yml` запускает Python-тесты и production-сборку frontend на push/PR.
-- `.github/workflows/pages.yml` собирает только `frontend/dist`, сохраняет `CNAME` и публикует статику в GitHub Pages после push в `main` или ручного запуска workflow.
+- `.github/workflows/pages.yml` собирает только `frontend/dist` и публикует статику в GitHub Pages после push в `main` или ручного запуска workflow. Если в корне есть `CNAME`, он копируется в артефакт; иначе используется стандартный URL Pages.
 - GitHub Pages не запускает FastAPI, SQLite и фоновые задачи. Без отдельного backend интерфейс покажет форму подключения, но данные и анализ не заработают.
 
 В настройках репозитория GitHub **Settings → Pages → Build and deployment → Source** должен быть выбран **GitHub Actions**. Текущая конфигурация репозитория использует legacy-источник `main`/`/`; переключайте его после того, как изменения будут влиты в `main` и workflow готов к запуску.

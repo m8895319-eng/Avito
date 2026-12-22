@@ -29,8 +29,13 @@ jobs:
         working-directory: frontend
       - run: npm run build
         working-directory: frontend
-      - name: Preserve the custom domain
-        run: cp CNAME frontend/dist/CNAME
+      - name: Preserve the custom domain when configured
+        run: |
+          if [ -f CNAME ]; then
+            cp CNAME frontend/dist/CNAME
+          else
+            echo "No CNAME file; GitHub Pages will use its default URL."
+          fi
       - uses: actions/upload-pages-artifact@v5
         with:
           path: frontend/dist
